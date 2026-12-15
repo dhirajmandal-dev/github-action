@@ -1,0 +1,14 @@
+name: Second Workfollow
+on: push
+
+jobs:
+  hello-jobs:
+    run-on: ubuntu-latest
+    steps: 
+      - name: Hello-steps
+        run: echo "hello second Workfollow this is the first jobs"
+  bye-jobs:
+    run-on: ubuntu-latest
+    steps:
+      - name: Bye jobs
+        run: echo "bye second Workfollow from bye jobs"  
