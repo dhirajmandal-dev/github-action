@@ -3,7 +3,7 @@ on: push
 
 jobs:
   hello-jobs:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps: 
       - name: Hello-steps
         run: echo "hello second Workfollow this is the first jobs"
