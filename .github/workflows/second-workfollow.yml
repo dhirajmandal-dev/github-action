@@ -8,7 +8,7 @@ jobs:
       - name: Hello-steps
         run: echo "hello second Workfollow this is the first jobs"
   bye-jobs:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Bye jobs
         run: echo "bye second Workfollow from bye jobs"  
