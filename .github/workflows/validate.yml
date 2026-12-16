@@ -1,6 +1,6 @@
 name: Github-Action-Test #WORK FOLLOW NAME
 
-on: push   #event
+on: workflow_dispatch   #event
 
 jobs:
   hello-jobs1:   #jobs-name
