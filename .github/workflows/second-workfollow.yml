@@ -1,5 +1,5 @@
 name: Second Workfollow
-on: workflow_dispatch
+on: push
 
 jobs:
   hello-jobs:
