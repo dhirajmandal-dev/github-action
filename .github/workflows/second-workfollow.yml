@@ -12,6 +12,6 @@ jobs:
     steps:
       - name: Bye jobs
         run: echo "bye second Workfollow from bye jobs"  
-    steps:
+   
       - name: fail jobs
         run: exit 1  
