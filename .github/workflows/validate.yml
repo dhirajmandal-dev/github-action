@@ -1,0 +1,16 @@
+name: Github-Action-Test #WORK FOLLOW NAME
+
+on: push   #event
+
+jobs:
+  hello-jobs1:   #jobs-name
+    runs-on: ubuntu-latest #running server
+    steps: #steps start
+      - name: get-repo-code
+        uses: actions/checkout@v4
+
+      - name: validate html file
+        run:  test -f index.html
+
+      - name: validate js file
+        run:  test -f script.js
