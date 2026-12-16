@@ -1,6 +1,10 @@
 name: jobs_work follows
 
-on: push
+on: 
+  workflow_run:
+    workflows: [Second Workfollow]
+    types:
+      - completed
 
 jobs:
   validate-html-file:
